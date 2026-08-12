@@ -9,7 +9,6 @@ Usage:
 """
 
 import boto3
-import json
 
 REGION = "us-east-1"
 
@@ -60,7 +59,7 @@ def create_test_guardrail():
     guardrail_id = response["guardrailId"]
     version = response["version"]
 
-    print(f"Guardrail created:")
+    print("Guardrail created:")
     print(f"  ID:      {guardrail_id}")
     print(f"  Version: {version}")
     print(f"  Region:  {REGION}")
